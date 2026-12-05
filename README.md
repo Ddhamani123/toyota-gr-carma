@@ -1,5 +1,5 @@
 # Carma: Fastest Lap Intelligence
-Best of Driver Training/Insights of [Hack the Track hackathon]([url](https://devpost.com/software/carma-fastest-lap-intelligence)) by Toyota GR!
+Best of Driver Training/Insights of [Hack the Track hackathon](https://devpost.com/software/carma-fastest-lap-intelligence) by Toyota GR!
 
 Carma is a Streamlit dashboard we built to explore fastest laps at COTA and Barber. We took the Toyota GR dataset, added our own reference lines, generated fastest-lap parquet files, and turned everything into an interactive tool that lets you compare laps, replay “ghost” laps, and dig into driver style and sector deltas.
 
